@@ -13,7 +13,7 @@ not run the server, edit app settings, or grant a project access.
 
 ## Install
 
-1. Open the [add-on source and instructions](https://github.com/MCShotty/UnrealCode/tree/main/integrations/windows-computer-use).
+1. Open the [add-on source and instructions](https://github.com/MCShotty/UnrealCode/blob/main/integrations/windows-computer-use/README.md).
 2. Download or clone the repository, review `Install.ps1`, then run it in PowerShell:
 
    ```powershell
