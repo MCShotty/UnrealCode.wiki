@@ -7,6 +7,7 @@ This wiki is being built one topic at a time. Its first complete setup guide is 
 ## Start here
 
 - **[Skills and MCP](Skills-and-MCP)** — built-in and project skills, creating a `SKILL.md`, connecting remote, Windows, or container MCP servers, grants, approvals, and troubleshooting.
+- **[Windows computer use add-on](Windows-computer-use-add-on)** — optional MCP sidecar for the existing 1.0.2 app, including installation, grants, and screenshot handling.
 - [Project README](https://github.com/MCShotty/UnrealCode#readme) — product overview and installation.
 - [Desktop documentation](https://github.com/MCShotty/UnrealCode/blob/main/desktop/README.md) — current desktop behavior and architecture.
 - [Security boundaries](https://github.com/MCShotty/UnrealCode/blob/main/SECURITY.md) — trust and permission model.

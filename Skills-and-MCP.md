@@ -14,6 +14,8 @@ Checked against **UnrealCode v1.0.2**, source commit [`3236e47`](https://github.
 
 A skill is Markdown instructions, not executable code and not a new permission. An MCP server is software you install or host separately; adding its connection does not automatically grant its tools to every project.
 
+For Windows app interaction without a new UnrealCode installer, see the [optional computer-use MCP add-on](Windows-computer-use-add-on).
+
 ## Before you begin
 
 1. Open the project you intend to use and accept its project trust prompt.
