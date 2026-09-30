@@ -1,25 +1,42 @@
-# UnrealCode Wiki
+# UnrealCode
 
-UnrealCode is a Windows desktop coding app built with Electron and React. Its agent runtime is the Unreal Agent Go harness in a Docker project container. The desktop app handles project trust, credentials, host integrations, workspaces, and recovery. The backend runs the coding session and records its events.
+UnrealCode is a Windows app for coding with an AI agent. It uses Electron and React for the interface and Unreal Agent in Docker for coding tools. You bring the model provider. Unreal Engine is not required.
 
-This wiki is being built one topic at a time. Its first complete setup guide is **[Skills and MCP](Skills-and-MCP)**: how to add project instructions and connect external tools safely.
+This guide covers **1.0.3**, checked on September 30, 2026.
 
 ## Start here
 
-- **[Skills and MCP](Skills-and-MCP)** — built-in and project skills, creating a `SKILL.md`, connecting remote, Windows, or container MCP servers, grants, approvals, and troubleshooting.
-- **[Windows computer use add-on](Windows-computer-use-add-on)** — optional MCP sidecar for the existing 1.0.2 app, including installation, grants, and screenshot handling.
-- [Project README](https://github.com/MCShotty/UnrealCode#readme) — product overview and installation.
-- [Desktop documentation](https://github.com/MCShotty/UnrealCode/blob/main/desktop/README.md) — current desktop behavior and architecture.
-- [Security boundaries](https://github.com/MCShotty/UnrealCode/blob/main/SECURITY.md) — trust and permission model.
-- [Release verification](https://github.com/MCShotty/UnrealCode/blob/main/desktop/VERIFY_RELEASE.md) — checksum and provenance checks for published installers.
+- [Getting started](https://github.com/MCShotty/UnrealCode/wiki/Getting-started): install, verify the download, and open your first project.
+- [Projects and Docker](https://github.com/MCShotty/UnrealCode/wiki/Projects-and-Docker): trust, containers, and isolated workspaces.
+- [Providers and models](https://github.com/MCShotty/UnrealCode/wiki/Providers-and-models): accounts, local servers, and model selection.
+- [Chat and sessions](https://github.com/MCShotty/UnrealCode/wiki/Chat-and-sessions): messages, questions, steering, and history.
 
-## The main pieces
+## Work on a task
 
-| Part | Responsibility |
-| --- | --- |
-| Electron main process | Project trust, credentials, Docker, GitHub, MCP connections, browser tabs, documents, and recovery. |
-| React renderer | Chat, files, Skills, Connections, review, activity, and settings. |
-| Go bridge in Docker | Sessions, tools, approvals, lifecycle events, and agent coordination. |
-| Project folder | The files you choose to trust, including optional `.harness/skills`. |
+- [Planning and goals](https://github.com/MCShotty/UnrealCode/wiki/Planning-and-goals)
+- [Agent team](https://github.com/MCShotty/UnrealCode/wiki/Agent-team)
+- [Files and terminal](https://github.com/MCShotty/UnrealCode/wiki/Files-and-terminal)
+- [Review and GitHub](https://github.com/MCShotty/UnrealCode/wiki/Review-and-GitHub)
+- [Workflows, jobs, and hooks](https://github.com/MCShotty/UnrealCode/wiki/Workflows-jobs-and-hooks)
+- [Tool Activity and timeline](https://github.com/MCShotty/UnrealCode/wiki/Tool-Activity-and-timeline)
 
-The guide reflects **v1.0.2** and source commit [`3236e47`](https://github.com/MCShotty/UnrealCode/commit/3236e47d1067ae9cbd348c7b3eaa6ff276c7c4b4). Later releases may change UI labels or behavior.
+## Give the agent context and tools
+
+- [Context and instructions](https://github.com/MCShotty/UnrealCode/wiki/Context-and-instructions)
+- [Fieldnotes](https://github.com/MCShotty/UnrealCode/wiki/Fieldnotes)
+- [Memory](https://github.com/MCShotty/UnrealCode/wiki/Memory)
+- [Abilities: Skills and MCP](https://github.com/MCShotty/UnrealCode/wiki/Skills-and-MCP)
+- [Browser](https://github.com/MCShotty/UnrealCode/wiki/Browser)
+- [Computer](https://github.com/MCShotty/UnrealCode/wiki/Computer)
+- [Documents and OCR](https://github.com/MCShotty/UnrealCode/wiki/Documents-and-OCR)
+
+## Manage the app
+
+- [Settings and shortcuts](https://github.com/MCShotty/UnrealCode/wiki/Settings-and-shortcuts)
+- [Usage and diagnostics](https://github.com/MCShotty/UnrealCode/wiki/Usage-and-diagnostics)
+- [Storage and recovery](https://github.com/MCShotty/UnrealCode/wiki/Storage-and-recovery)
+- [Privacy and permissions](https://github.com/MCShotty/UnrealCode/wiki/Privacy-and-permissions)
+- [Troubleshooting](https://github.com/MCShotty/UnrealCode/wiki/Troubleshooting)
+- [Development and releases](https://github.com/MCShotty/UnrealCode/wiki/Development-and-releases)
+
+The installer is unsigned and updates are installed manually. Computer is experimental and off by default. [Release notes](https://github.com/MCShotty/UnrealCode/releases/tag/v1.0.3) list the remaining acceptance gaps.
